@@ -3,11 +3,11 @@
  "total_rows": 96081,
  "chains": {
   "obi_hu": {
-   "products": 43358,
+   "products": 62522,
    "price_changes": 0,
    "suspicious_changes": 0,
    "expired": 0,
-   "seconds": 18007.0
+   "seconds": 18003.6
   }
  }
 }
