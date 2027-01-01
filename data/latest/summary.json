@@ -1,13 +1,9 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "total_rows": 93593,
  "chains": {
   "obi_hu": {
-   "products": 93581,
-   "price_changes": 0,
-   "suspicious_changes": 0,
-   "expired": 5,
-   "seconds": 8647.2
+   "error": "HTTPError: HTTP Error 404: Not Found"
   }
  }
 }
